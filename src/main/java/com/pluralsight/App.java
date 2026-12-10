@@ -15,6 +15,7 @@ public class App {
         // Workbook 7a pp. 112 and 115
         // The password comes from the DB_PASSWORD environment variable, set in IntelliJ's run configuration
         BasicDataSource dataSource = new BasicDataSource();
+
         // the database name at the end of the URL works like USE Northwind;
         dataSource.setUrl("jdb"+"c:mysql://localhost:3306/northwind");
         dataSource.setUsername("root");
